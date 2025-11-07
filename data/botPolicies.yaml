@@ -27,6 +27,9 @@ bots:
   # - import: (data)/meta/ai-block-moderate.yaml
   # - import: (data)/meta/ai-block-permissive.yaml
 
+  # People search/data harvesting crawlers
+  - import: (data)/crawlers/data-harvesting.yaml
+
   # Search engine crawlers to allow, defaults to:
   #   - Google (so they don't try to bypass Anubis)
   #   - Apple

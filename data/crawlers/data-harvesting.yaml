@@ -1,0 +1,43 @@
+# People search engines, AI face recognition, and similar services
+- name: "data-harvesting"
+  # PiplBot agent from https://pipl.com/bot
+  # PimEyesBot is just a guess. https://pimeyes.com/en/privacy-policy states:
+  # "During the collection of such data, PimEyes abides by the distinct regulations of each website accessed by PimEyesBot web robots and only downloads data from sites which officially allow data scrapping"
+  # It also seems to be mentioned as a crawler in this GitHub repository: https://github.com/commoncrawl/robotstxt-experiments/blob/ce24ddafe1d809984703fa090c23948af95eec33/data/top-k-sample/user-agents-frequent.csv#L6189
+  # And see https://www.wired.com/story/a-face-recognition-site-crawled-the-web-for-dead-peoples-photos/
+  # VelenPublicWebCrawler is used by https://hunter.io/, an email search website; see https://velen.io/, https://hunter.io/robot
+  user_agent_regex: >-
+    PiplBot|PimEyesBot|VelenPublicWebCrawler|Mozilla\/5\.0 \(compatible; VelenPublicWebCrawler\/1\.0; \+https:\/\/velen\.io\)|ZoominfoBot|(L|l)inkfluence|admantx|ADmantX|ias_crawler|ias_wombles|IAS (C|c)rawler \(ias_crawler; https?:\/\/integralads\.com\/site-indexing-policy\/\)|IAS (W|w)ombles \(ias_wombles; https?:\/\/integralads\.com\/site-indexing-policy\/\)
+  remote_addresses:
+  # apparently related to "LexisNexis risk solutions", which harvests data for company/government usage
+  # https://ipinfo.io/AS25923/69.84.184.0/21, https://radar.cloudflare.com/as25923
+  # https://risk.lexisnexis.com/products/digital-identity-network, https://risk.lexisnexis.com/insights-resources/article/lexid-digital
+  - "69.84.184.0/21"
+  # https://integralads.com/policy-docs/iasbot.json, linked from https://integralads.com/ias-privacy-data-management/policies/site-indexing-policy/
+  - 3.217.168.199
+  - 18.214.43.70
+  - 3.226.51.67
+  - 162.211.125.5
+  - 162.211.125.4
+  - 92.204.190.235
+  - 92.204.170.15
+  - 35.175.92.196
+  - 34.195.212.30
+  - 23.21.212.31
+  - 92.42.105.32
+  - 92.42.105.33
+  - 92.42.105.34
+  - 92.42.105.35
+  - 92.42.105.36
+  - 92.42.105.37
+  - 92.42.105.38
+  - 92.42.105.39
+  - 173.224.127.64
+  - 173.224.127.65
+  - 173.224.127.66
+  - 173.224.127.67
+  - 173.224.127.68
+  - 173.224.127.69
+  - 173.224.127.70
+  - 173.224.127.71
+  action: DENY
